@@ -16,7 +16,6 @@ class Solution:
                 else:
                     cnt += 1
 
-            # Add the last group
             res.append(str(cnt) + s[-1])
 
             s = "".join(res)
